@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Calendar</string>
+    <string name="menu_title">Меню</string>
+    <string name="change_theme">Сменить тему</string>
+    <string name="go_to_month">Перейти к месяцу</string>
+    <string name="today">Сегодня</string>
+    <string name="trash">Корзина</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Отмена</string>
+    <string name="info_message">Smart Calendar - это приложение с календарём, в котором вы можете хранить ваши списки дел и дни рождения знакомых. Приятного пользования!</string>
+    <string name="no_events">Здесь ещё нет событий</string>
+    <string name="no_deleted_events">Нет удалённых событий</string>
+    <string name="add_note">+ заметка на %s</string>
+    <string name="add_todo">+ список дел на %s</string>
+    <string name="add_birthday">+ день рождения на %s</string>
+    <string name="events_on">События на %s:</string>
+    <string name="note">Заметка</string>
+    <string name="todo">Список дел</string>
+    <string name="birthday">День рождения</string>
+    <string name="restore">Восстановить</string>
+    <string name="back">Назад</string>
+</resources>
